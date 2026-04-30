@@ -3,7 +3,7 @@ Hi! I’m Matteo, better known as Matte.<br>I love building websites, apps, and 
 
 
 ## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/https://discord.gg/E5R2BymHYu) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:matte.abate@outlook.it) 
+[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/https://discord.gg/E5R2BymHYu) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:official@mattedev.com) 
 
 # 💻 Tech Stack:
 
@@ -19,8 +19,8 @@ Hi! I’m Matteo, better known as Matte.<br>I love building websites, apps, and 
 ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=flat\&logo=Canva\&logoColor=white)
 ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat\&logo=github\&logoColor=white)
 ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=flat\&logo=php\&logoColor=white)
-![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=flat\&logo=gnu-bash\&logoColor=white)
-![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=flat\&logo=windows-terminal\&logoColor=white)
+![Bash Script & Linux](https://img.shields.io/badge/bash_script-%23121011.svg?style=flat\&logo=gnu-bash\&logoColor=white)
+![MS-DOS & Windows terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=flat\&logo=windows-terminal\&logoColor=white)
 
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=hi-its-matte&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
@@ -31,8 +31,5 @@ Hi! I’m Matteo, better known as Matte.<br>I love building websites, apps, and 
 ---
 [![](https://visitcount.itsvg.in/api?id=hi-its-matte&icon=0&color=0)](https://visitcount.itsvg.in)
 
-  ## 💰 You can help me by Donating
-  [![Ko-Fi](https://img.shields.io/badge/Ko--fi-F16061?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/mattedev) 
 
-  
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
