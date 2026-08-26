@@ -1,5 +1,5 @@
-# Hi, I'm MatteDev 👋
-### aka Matte — Full-Stack Developer & Digital Builder
+# Hi, I'm Matthew 👋
+### aka Matteo — Full-Stack Developer & Digital Builder
 
 I design and build websites, apps, and tools — from pixel-perfect UIs to robust back-end systems. I care about speed, usability, and clean code.
 
