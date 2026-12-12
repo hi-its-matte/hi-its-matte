@@ -1,52 +1,75 @@
-# Hi, I'm Matthew 👋
-### aka Matteo — Full-Stack Developer & Digital Builder
+<div align="center">
 
-I design and build websites, apps, and tools — from pixel-perfect UIs to robust back-end systems. I care about speed, usability, and clean code.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:4f46e5,100:06b6d4&height=220&section=header&text=Hi,%20I%27m%20Matteo%20%F0%9F%91%8B&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20Developer%20%2526%20Digital%20Builder&descAlignY=58
+" width="100%" alt="Hi, I'm Matteo - Full-Stack Developer & Digital Builder" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=Websites%2C+apps+and+tools;From+pixel-perfect+UIs+to+solid+back-ends;Speed%2C+usability+and+clean+code" alt="Websites, apps and tools" />
+
+
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:matteo@mattedev.com)
+
+</div>
 
 ---
 
 ### 🧠 What I work on
 
-- **Full-stack web development** — end-to-end, from DB to deploy
-- **UI/UX design** — simple, accessible, and intentional
-- **Performance, SEO & accessibility** — because details matter
-- **Open-source experiments** — tools, snippets & libraries worth sharing
+| 🧩 Full-stack | 🎨 UI/UX | ⚡ Quality | 🌱 Open source |
+|:---:|:---:|:---:|:---:|
+| End-to-end, from DB to deploy | Simple, accessible, intentional | Performance, SEO & accessibility | Tools, snippets & libraries |
+
+### 💼 My work
+
+- 🚀 **Founder** of [MatteDev Studio](https://mattedev.com), my own dev studio building web projects and tools.
+- 🤝 **Volunteer** at [Aura Studio Italia](https://aurastudioitalia.it), contributing to their digital projects
 
 ---
 
-### 💼 My Work
+### 🛠️ Tech stack
 
-- 🚀 **Founder** of [MatteDev Studio](https://mattedev.com) — my own dev studio building web projects and tools
-- 🤝 **Volunteer** at [Aura Studio Italia](https://aurastudioitalia.it) — contributing to their digital projects
+<div align="center">
 
----
+<img src="https://skillicons.dev/icons?i=js,py,php,c,html,css,bash,md,firebase,netlify,github&perline=11" alt="JavaScript, Python, PHP, C, HTML, CSS, Bash, Markdown, Firebase, Netlify, GitHub" />
 
-### 🛠️ Tech Stack
 
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E)
-![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54)
-![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=flat&logo=php&logoColor=white)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white)
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat&logo=c&logoColor=white)
-![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=flat&logo=markdown&logoColor=white)
-![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=flat&logo=firebase)
-![Netlify](https://img.shields.io/badge/netlify-%2300C7B7.svg?style=flat&logo=netlify&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white)
-![Bash](https://img.shields.io/badge/bash-%23121011.svg?style=flat&logo=gnu-bash&logoColor=white)
-![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=flat&logo=windows-terminal&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=flat&logo=Canva&logoColor=white)
+
+</div>
 
 ---
 
-### 📊 GitHub Streak
+### 📊 GitHub stats
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=hi-its-matte&theme=dark&hide_border=true)
+<div align="center">
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=hi-its-matte&show_icons=true&include_all_commits=true&hide_border=true&theme=tokyonight" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=hi-its-matte&show_icons=true&include_all_commits=true&hide_border=true&theme=default" alt="GitHub stats" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=hi-its-matte&layout=compact&hide_border=true&theme=tokyonight" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hi-its-matte&layout=compact&hide_border=true&theme=default" alt="Top languages" />
+</picture>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=hi-its-matte&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com/?user=hi-its-matte&theme=default&hide_border=true" alt="GitHub streak" />
+</picture>
 
-### 🌐 Find me
+<!--
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=hi-its-matte&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution graph" />
+-->
 
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:matteo@mattedev.com)
+</div>
 
+---
 
+### 📌 Featured projects
+
+| Project | What it is | Language |
+|---|---|---|
+| [**code_generator**](https://github.com/hi-its-matte/code_generator) | Code generator | Python |
+| [**aria_project_free_files**](https://github.com/hi-its-matte/aria_project_free_files) | Free assets from AriaOS, an operating system I developed | C |
+| [**aura_plus_kt**](https://github.com/hi-its-matte/aura_plus_kt) | Aura Plus | Kotlin |
+| [**aura_docs_kt**](https://github.com/hi-its-matte/aura_docs_kt) | Aura Docs | Kotlin |
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:4f46e5,100:0f172a&height=100&section=footer" width="100%" alt="" />
