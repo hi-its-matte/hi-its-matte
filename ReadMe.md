@@ -61,15 +61,4 @@
 
 </div>
 
----
-
-### 📌 Featured projects
-
-| Project | What it is | Language |
-|---|---|---|
-| [**code_generator**](https://github.com/hi-its-matte/code_generator) | Code generator | Python |
-| [**aria_project_free_files**](https://github.com/hi-its-matte/aria_project_free_files) | Free assets from AriaOS, an operating system I developed | C |
-| [**aura_plus_kt**](https://github.com/hi-its-matte/aura_plus_kt) | Aura Plus | Kotlin |
-| [**aura_docs_kt**](https://github.com/hi-its-matte/aura_docs_kt) | Aura Docs | Kotlin |
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:4f46e5,100:0f172a&height=100&section=footer" width="100%" alt="" />
